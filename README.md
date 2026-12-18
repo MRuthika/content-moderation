@@ -128,7 +128,7 @@ In Deliverable 1, the Civil Comments labels were treated as always correct. In t
 Requires Python 3.9 or newer.
 
 ```bash
-git clone https://github.com/vadlakondakavya/content-moderation.git
+git clone https://github.com/MRuthika/content-moderation.git
 cd content-moderation
 pip install -r requirements.txt
 jupyter notebook 01_active_learning.ipynb
