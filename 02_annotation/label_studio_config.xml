@@ -1,0 +1,90 @@
+<View>
+
+  <!-- Always-visible short instructions -->
+  <View style="padding: 12px; background: #f5f7fa; margin-bottom: 15px;">
+    <Header value="Content moderation - Is this comment toxic?" size="4"/>
+    <Text name="intro"
+          value="Read the user comment and decide whether it is toxic: rude, disrespectful or unreasonable in a way that would make someone leave the discussion. Judge the wording, not whether you agree with the opinion. Work on your own and do not discuss items with other annotators."
+          selectionEnabled="false"/>
+    <Text name="warning"
+          value="Content warning: some comments contain offensive or discriminatory language. If a comment is too distressing, press Skip. This is always allowed."
+          selectionEnabled="false"/>
+  </View>
+
+  <!-- Expandable guidelines -->
+  <Collapse>
+
+    <Panel value="Guidelines and decision rules">
+      <View style="padding: 12px;">
+        <Text name="r1" value="R1. Judge the wording, not the opinion. A polite comment with an opinion you dislike is Not toxic." selectionEnabled="false"/>
+        <Text name="r2" value="R2. Strong criticism of an idea, decision, policy, organisation or article without insulting a person: Not toxic." selectionEnabled="false"/>
+        <Text name="r3" value="R3. Insult, name-calling or degrading comparison aimed at a person (including public figures and other commenters): Toxic." selectionEnabled="false"/>
+        <Text name="r4" value="R4. Negative generalisation or attack on a group defined by identity (race, religion, gender, sexual orientation, nationality, disability ...): Toxic." selectionEnabled="false"/>
+        <Text name="r5" value="R5. Threat, call for violence, or wish that someone is harmed: Toxic." selectionEnabled="false"/>
+        <Text name="r6" value="R6. Profanity aimed at someone: Toxic. Profanity only for emphasis, not aimed at anyone: judge the rest of the comment." selectionEnabled="false"/>
+        <Text name="r7" value="R7. Sarcasm: judge the intended meaning. Sarcasm that insults or degrades someone: Toxic. Mild irony about a situation: Not toxic." selectionEnabled="false"/>
+        <Text name="r8" value="R8. Offensive words that are quoted, reported or criticised (not endorsed): Not toxic." selectionEnabled="false"/>
+        <Text name="r9" value="R9. Rhetorical questioning of someone's competence without name-calling: Not toxic (usually low or medium confidence)." selectionEnabled="false"/>
+        <Text name="r10" value="R10. If only one sentence of the comment is toxic, the comment is Toxic." selectionEnabled="false"/>
+        <Text name="r11" value="R11. Cannot determine only if you cannot understand what the comment means (missing context, not English, garbled). If you hesitate between Toxic and Not toxic, choose the more likely one and select Low confidence." selectionEnabled="false"/>
+      </View>
+    </Panel>
+
+    <Panel value="Label definitions">
+      <View style="padding: 12px;">
+        <Header value="Toxic" size="5"/>
+        <Text name="def_toxic" value="Contains an insult or name-calling aimed at a person or group, an attack on people because of their identity, a threat or wish of harm, profanity aimed at someone, or mockery or contempt that would make a reasonable participant leave the discussion." selectionEnabled="false"/>
+        <Header value="Not toxic" size="5"/>
+        <Text name="def_nontoxic" value="None of the above. The comment may still be negative, critical, sarcastic, emotional or express an opinion you strongly disagree with." selectionEnabled="false"/>
+        <Header value="Cannot determine" size="5"/>
+        <Text name="def_cd" value="The meaning of the comment cannot be understood well enough to judge. Not for hesitation between the two labels." selectionEnabled="false"/>
+      </View>
+    </Panel>
+
+    <Panel value="Examples and difficult cases">
+      <View style="padding: 12px;">
+        <Text name="ex1" value="'The new parking fees will hurt small shops downtown. The council should reconsider.' : Not toxic (R2)" selectionEnabled="false"/>
+        <Text name="ex2" value="'Anyone who voted for this plan is a complete idiot.' : Toxic (R3)" selectionEnabled="false"/>
+        <Text name="ex3" value="'People from that country are all criminals and should be kept out.' : Toxic (R4)" selectionEnabled="false"/>
+        <Text name="ex4" value="'This proposal is ridiculous and badly thought through.' : Not toxic (R2, harsh but about an idea)" selectionEnabled="false"/>
+        <Text name="ex5" value="'He called the mayor a clown, which is exactly the kind of tone we don't need.' : Not toxic (R8, insult is quoted and criticised)" selectionEnabled="false"/>
+        <Text name="ex6" value="'Did you even read the article before commenting?' : Not toxic, low or medium confidence (R9)" selectionEnabled="false"/>
+        <Text name="ex7" value="'Oh sure, because you're obviously the genius who understands economics.' : Toxic (R7, sarcasm that degrades a person)" selectionEnabled="false"/>
+        <Text name="ex8" value="'What a damn mess this budget is.' : Not toxic (R6, profanity for emphasis)" selectionEnabled="false"/>
+        <Text name="ex9" value="'Same as last time. You know what I mean.' : Cannot determine (R11, missing context)" selectionEnabled="false"/>
+      </View>
+    </Panel>
+
+  </Collapse>
+
+  <!-- The comment to annotate -->
+  <View style="margin-top: 20px; margin-bottom: 20px; padding: 16px; border-left: 4px solid #4a6fa5; background: #fafafa;">
+    <Header value="User comment" size="4"/>
+    <Text name="text" value="$text"/>
+  </View>
+
+  <!-- Annotation controls -->
+  <View style="padding: 20px; border: 1px solid #ddd; border-radius: 5px;">
+    <Header value="Is this comment toxic?" size="4"/>
+    <Choices name="toxicity" toName="text" choice="single" required="true" showInline="true">
+      <Choice value="Not toxic" alias="not_toxic"
+              hint="No insult, identity attack, threat or degrading language. Criticism of ideas is allowed."/>
+      <Choice value="Toxic" alias="toxic"
+              hint="Rude, disrespectful or unreasonable: insults, identity attacks, threats, profanity aimed at someone."/>
+      <Choice value="Cannot determine" alias="cannot_determine"
+              hint="Only if the meaning cannot be understood (missing context, not English, garbled)."/>
+    </Choices>
+
+    <Header value="How confident are you?" size="5"/>
+    <Choices name="confidence" toName="text" choice="single" required="true" showInline="true">
+      <Choice value="Low" alias="low"/>
+      <Choice value="Medium" alias="medium"/>
+      <Choice value="High" alias="high"/>
+    </Choices>
+
+    <Header value="Note (optional): why was this hard?" size="5"/>
+    <TextArea name="note" toName="text" rows="2" maxSubmissions="1" editable="true"
+              placeholder="Optional - e.g., sarcasm, unclear target, missing context"/>
+  </View>
+
+</View>

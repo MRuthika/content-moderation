@@ -1,0 +1,4227 @@
+[
+  {
+    "id": 6,
+    "annotations": [
+      {
+        "id": 6,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "toxic"
+              ]
+            },
+            "id": "q8DZMvHOpk",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "b9-nSGWuwY",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T19:32:10.181314Z",
+        "updated_at": "2026-12-17T19:32:10.181332Z",
+        "draft_created_at": null,
+        "lead_time": 89.318,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "582b0c84-61f9-420d-9ae2-5f497472de8c",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 6,
+        "project": 5,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 31,
+        "completed_by": 3,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "not_toxic"
+              ]
+            },
+            "id": "8Lg7gjdyVh",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "_G0mFGvbI9",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T19:50:11.900280Z",
+        "updated_at": "2026-12-17T19:50:11.900301Z",
+        "draft_created_at": "2026-12-17T19:50:09.157121Z",
+        "lead_time": 157.899,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "79dbbee9-4fec-481a-8b6d-55df7df13964",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 6,
+        "project": 5,
+        "updated_by": 3,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 75,
+        "completed_by": 4,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "toxic"
+              ]
+            },
+            "id": "rZscs-6lcG",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "djolstwP_o",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T20:19:00.428274Z",
+        "updated_at": "2026-12-17T20:19:00.428293Z",
+        "draft_created_at": "2026-12-17T20:18:58.996681Z",
+        "lead_time": 39.927,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "ca8bff97-301c-421c-a14b-07e4a40a63c6",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 6,
+        "project": 5,
+        "updated_by": 4,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "val_2856",
+      "text": "He seems more like a coward afraid to upset a part of his base.  The habitual Tweeter goes silent.  Hiding in his golf course.  His own national security advisor called it Terrorism.  He had a chance to denounce hate, the KKK, and the alt right at his brief press conference, but he walked off without saying a word.  Now on the day after, the Orange One is conspicuously quite while his surrogates fan out to say what he was too afraid to say.  He is a total coward."
+    },
+    "meta": {},
+    "created_at": "2026-12-17T19:15:58.618555Z",
+    "updated_at": "2026-12-17T20:19:00.442085Z",
+    "allow_skip": true,
+    "inner_id": 1,
+    "total_annotations": 3,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 5,
+    "updated_by": 4,
+    "comment_authors": []
+  },
+  {
+    "id": 7,
+    "annotations": [
+      {
+        "id": 7,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "toxic"
+              ]
+            },
+            "id": "d-INnODJRP",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "medium"
+              ]
+            },
+            "id": "0vIZdjaT4x",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T19:32:23.943949Z",
+        "updated_at": "2026-12-17T19:32:23.943966Z",
+        "draft_created_at": null,
+        "lead_time": 13.597,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "fcf04a83-e94a-45c8-89c0-2986d4312b6a",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 7,
+        "project": 5,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 40,
+        "completed_by": 3,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "not_toxic"
+              ]
+            },
+            "id": "9p1SUu854j",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "qMawvq_acR",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T19:57:35.298502Z",
+        "updated_at": "2026-12-17T19:57:35.298531Z",
+        "draft_created_at": "2026-12-17T19:57:29.941305Z",
+        "lead_time": 48.657,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "173bf40d-52c5-443c-9282-bacd691c9b46",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 7,
+        "project": 5,
+        "updated_by": 3,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 74,
+        "completed_by": 4,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "toxic"
+              ]
+            },
+            "id": "20Z1LK5F-U",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "qz9Kf6gpZY",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T20:18:13.491379Z",
+        "updated_at": "2026-12-17T20:18:13.491398Z",
+        "draft_created_at": null,
+        "lead_time": 13.461,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "428a6d54-960d-4487-b42d-85918d1f2457",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 7,
+        "project": 5,
+        "updated_by": 4,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "val_2604",
+      "text": "Oh,my,Hillary's gender bender hipster latte sippers feel unsafe,what on heaven can we do? I feel so ...unsafe......lol!"
+    },
+    "meta": {},
+    "created_at": "2026-12-17T19:15:58.618574Z",
+    "updated_at": "2026-12-17T20:18:13.506586Z",
+    "allow_skip": true,
+    "inner_id": 2,
+    "total_annotations": 3,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 5,
+    "updated_by": 4,
+    "comment_authors": []
+  },
+  {
+    "id": 8,
+    "annotations": [
+      {
+        "id": 8,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "cannot_determine"
+              ]
+            },
+            "id": "Sb0Q1xIhm9",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "medium"
+              ]
+            },
+            "id": "7vbSXjsvgh",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T19:32:41.025919Z",
+        "updated_at": "2026-12-17T19:32:41.025934Z",
+        "draft_created_at": null,
+        "lead_time": 16.935,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "74adab9f-fcee-47f5-be0d-75cefebb60de",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 8,
+        "project": 5,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 35,
+        "completed_by": 3,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "cannot_determine"
+              ]
+            },
+            "id": "zR5djrrdwv",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "O6qTEcFZCh",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T19:54:14.122380Z",
+        "updated_at": "2026-12-17T19:54:14.122407Z",
+        "draft_created_at": "2026-12-17T19:54:08.755966Z",
+        "lead_time": 47.052,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "abbf0c40-a496-48b1-a1a2-99abb116ff91",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 8,
+        "project": 5,
+        "updated_by": 3,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 60,
+        "completed_by": 4,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "toxic"
+              ]
+            },
+            "id": "WZjXjCQT9b",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "mBUq-CzYNa",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T20:13:50.878967Z",
+        "updated_at": "2026-12-17T20:13:50.878986Z",
+        "draft_created_at": null,
+        "lead_time": 17.518,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "b2b7eced-d377-4b64-a669-04a74d2330b4",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 8,
+        "project": 5,
+        "updated_by": 4,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "val_4925",
+      "text": "You're confused; Trump is not a \"Right Wing\" politician. He's more liberal than most southern democrats. He's just more patriotic than Benghazi Clinton."
+    },
+    "meta": {},
+    "created_at": "2026-12-17T19:15:58.618588Z",
+    "updated_at": "2026-12-17T20:13:50.891780Z",
+    "allow_skip": true,
+    "inner_id": 3,
+    "total_annotations": 3,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 5,
+    "updated_by": 4,
+    "comment_authors": []
+  },
+  {
+    "id": 9,
+    "annotations": [
+      {
+        "id": 9,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "cannot_determine"
+              ]
+            },
+            "id": "wv-PWR_gAO",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "medium"
+              ]
+            },
+            "id": "Jy4K5dfu3T",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T19:33:34.635789Z",
+        "updated_at": "2026-12-17T19:33:34.635805Z",
+        "draft_created_at": null,
+        "lead_time": 53.446,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "50e1b181-0cd5-4432-913a-5554be0ee889",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 9,
+        "project": 5,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 55,
+        "completed_by": 3,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "toxic"
+              ]
+            },
+            "id": "4QwmLYGwPs",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "SUBAbgVO-P",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T20:06:20.771066Z",
+        "updated_at": "2026-12-17T20:06:20.771096Z",
+        "draft_created_at": null,
+        "lead_time": 51.547,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "9f1ff3cd-15bf-4748-aaab-5a1dfa786139",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 9,
+        "project": 5,
+        "updated_by": 3,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 56,
+        "completed_by": 4,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "not_toxic"
+              ]
+            },
+            "id": "CRIGyv0CX4",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "medium"
+              ]
+            },
+            "id": "qO_E7b6FY7",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T20:11:01.395313Z",
+        "updated_at": "2026-12-17T20:11:01.395335Z",
+        "draft_created_at": "2026-12-17T20:10:52.615251Z",
+        "lead_time": 207.154,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "44553bbc-e302-484f-83c6-bc84c47ca331",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 9,
+        "project": 5,
+        "updated_by": 4,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "val_0623",
+      "text": "Official term, as laid out in the US Constitution, is \"Liar in Chief\""
+    },
+    "meta": {},
+    "created_at": "2026-12-17T19:15:58.618600Z",
+    "updated_at": "2026-12-17T20:11:01.410202Z",
+    "allow_skip": true,
+    "inner_id": 4,
+    "total_annotations": 3,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 5,
+    "updated_by": 4,
+    "comment_authors": []
+  },
+  {
+    "id": 10,
+    "annotations": [
+      {
+        "id": 10,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "not_toxic"
+              ]
+            },
+            "id": "7fz8SSlgmY",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "medium"
+              ]
+            },
+            "id": "JRcWjXlrX4",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T19:34:03.353024Z",
+        "updated_at": "2026-12-17T19:34:03.353041Z",
+        "draft_created_at": null,
+        "lead_time": 28.554,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "ac9f0e89-cf87-4c11-bcce-91f054717ab3",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 10,
+        "project": 5,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 49,
+        "completed_by": 3,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "cannot_determine"
+              ]
+            },
+            "id": "1DSjIlakKx",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "JA4vvFv2UC",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T20:02:59.637430Z",
+        "updated_at": "2026-12-17T20:02:59.637451Z",
+        "draft_created_at": null,
+        "lead_time": 43.102,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "af748527-5338-43a3-81f4-0172a9787873",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 10,
+        "project": 5,
+        "updated_by": 3,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 69,
+        "completed_by": 4,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "cannot_determine"
+              ]
+            },
+            "id": "pD0AAJZd8n",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "medium"
+              ]
+            },
+            "id": "_PzPTMVVKQ",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T20:16:47.016892Z",
+        "updated_at": "2026-12-17T20:16:47.016909Z",
+        "draft_created_at": null,
+        "lead_time": 22.086,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "058a28a8-c9f9-469b-b3e4-a0b08e8076d6",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 10,
+        "project": 5,
+        "updated_by": 4,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "val_3155",
+      "text": "Would be nice if the Star-Advertiser did a follow up story on what agency and or private entity is responsible for what. There should be more transparency about the bungled salvage efforts to date too. It is really amazing this eyesore has been sitting out there for almost a month. Where is the urgency if the boat is indeed leaking, leaching, or (ouch,) leeching oil products at this once pristine spot?"
+    },
+    "meta": {},
+    "created_at": "2026-12-17T19:15:58.618612Z",
+    "updated_at": "2026-12-17T20:16:47.029966Z",
+    "allow_skip": true,
+    "inner_id": 5,
+    "total_annotations": 3,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 5,
+    "updated_by": 4,
+    "comment_authors": []
+  },
+  {
+    "id": 11,
+    "annotations": [
+      {
+        "id": 11,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "cannot_determine"
+              ]
+            },
+            "id": "HrqVhcOPiX",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "medium"
+              ]
+            },
+            "id": "_4EW4WVBIO",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T19:34:21.835435Z",
+        "updated_at": "2026-12-17T19:34:21.835454Z",
+        "draft_created_at": null,
+        "lead_time": 18.334,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "c584e2ae-c625-4db4-b64e-9b845784e652",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 11,
+        "project": 5,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 47,
+        "completed_by": 3,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "cannot_determine"
+              ]
+            },
+            "id": "8C4Vgr6nYF",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "b_1krneBRv",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T20:01:53.749339Z",
+        "updated_at": "2026-12-17T20:01:53.749352Z",
+        "draft_created_at": null,
+        "lead_time": 24.152,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "73360545-c500-464f-85fb-9d31158f724f",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 11,
+        "project": 5,
+        "updated_by": 3,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 80,
+        "completed_by": 4,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "not_toxic"
+              ]
+            },
+            "id": "xt4MqHfQF8",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "medium"
+              ]
+            },
+            "id": "IhR-5Mk_Ut",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T20:20:29.879405Z",
+        "updated_at": "2026-12-17T20:20:29.879420Z",
+        "draft_created_at": null,
+        "lead_time": 14.859,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "7df8e20e-2899-4fe9-9d0e-6e946618ef82",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 11,
+        "project": 5,
+        "updated_by": 4,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "val_2397",
+      "text": "You miss my point entirely.  The point of this blog is to have rational, civil discussion of the issues.  When you and other posters show moral outrage at fellow posters after misinterpreting their posts, you are a troll."
+    },
+    "meta": {},
+    "created_at": "2026-12-17T19:15:58.618624Z",
+    "updated_at": "2026-12-17T20:20:29.891609Z",
+    "allow_skip": true,
+    "inner_id": 6,
+    "total_annotations": 3,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 5,
+    "updated_by": 4,
+    "comment_authors": []
+  },
+  {
+    "id": 12,
+    "annotations": [
+      {
+        "id": 12,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "not_toxic"
+              ]
+            },
+            "id": "6DTDnk9ZYQ",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "medium"
+              ]
+            },
+            "id": "lumRDkOxpZ",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T19:34:37.289079Z",
+        "updated_at": "2026-12-17T19:34:37.289096Z",
+        "draft_created_at": null,
+        "lead_time": 15.3,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "bfb2e5bb-ab1a-4b19-ab16-df5a280ddb9c",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 12,
+        "project": 5,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 34,
+        "completed_by": 3,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "toxic"
+              ]
+            },
+            "id": "y6S6tKPmgd",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "N8M2KGF74m",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T19:53:26.904966Z",
+        "updated_at": "2026-12-17T19:53:26.904985Z",
+        "draft_created_at": "2026-12-17T19:53:05.753136Z",
+        "lead_time": 80.189,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "e58de265-2938-4745-a548-a52e0bb955c6",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 12,
+        "project": 5,
+        "updated_by": 3,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 64,
+        "completed_by": 4,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "toxic"
+              ]
+            },
+            "id": "7opt_cu0nM",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "aD_MPJ3kQm",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T20:15:09.020309Z",
+        "updated_at": "2026-12-17T20:15:09.020337Z",
+        "draft_created_at": null,
+        "lead_time": 11.477,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "6b5cf861-d297-4fab-8b71-ca44b1b6539a",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 12,
+        "project": 5,
+        "updated_by": 4,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "val_2814",
+      "text": "Trump does not bother with anyone not Trump. That's why he's such a lousy leader, with a camp of backstabbing third-raters in his WH."
+    },
+    "meta": {},
+    "created_at": "2026-12-17T19:15:58.618636Z",
+    "updated_at": "2026-12-17T20:15:09.033704Z",
+    "allow_skip": true,
+    "inner_id": 7,
+    "total_annotations": 3,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 5,
+    "updated_by": 4,
+    "comment_authors": []
+  },
+  {
+    "id": 13,
+    "annotations": [
+      {
+        "id": 13,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "not_toxic"
+              ]
+            },
+            "id": "2i2bIUs7Dr",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "medium"
+              ]
+            },
+            "id": "m-AfZWauhw",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T19:34:52.019058Z",
+        "updated_at": "2026-12-17T19:34:52.019074Z",
+        "draft_created_at": null,
+        "lead_time": 14.563,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "71d46633-16b0-41f7-9a3f-fb14e15f6f43",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 13,
+        "project": 5,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 48,
+        "completed_by": 3,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "cannot_determine"
+              ]
+            },
+            "id": "eUylClmUpb",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "Tia_JGn_6h",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T20:02:16.366364Z",
+        "updated_at": "2026-12-17T20:02:16.366386Z",
+        "draft_created_at": null,
+        "lead_time": 22.468,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "22fda632-fd5a-4d94-81dd-2e3f591b1146",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 13,
+        "project": 5,
+        "updated_by": 3,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 78,
+        "completed_by": 4,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "cannot_determine"
+              ]
+            },
+            "id": "jaz6z9r_B-",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "u8P4ZSx0eo",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T20:20:00.152880Z",
+        "updated_at": "2026-12-17T20:20:00.152917Z",
+        "draft_created_at": null,
+        "lead_time": 21.165,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "18c48316-49c3-4e92-9910-5f6e81a9ce63",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 13,
+        "project": 5,
+        "updated_by": 4,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "val_3615",
+      "text": "How do you know that? Have you interviewed her? Interrogated her? Had her take a lie detector test? Talked to anyone she confides in?\nNo, you're spouting nonsense."
+    },
+    "meta": {},
+    "created_at": "2026-12-17T19:15:58.618648Z",
+    "updated_at": "2026-12-17T20:20:00.166772Z",
+    "allow_skip": true,
+    "inner_id": 8,
+    "total_annotations": 3,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 5,
+    "updated_by": 4,
+    "comment_authors": []
+  },
+  {
+    "id": 14,
+    "annotations": [
+      {
+        "id": 14,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "not_toxic"
+              ]
+            },
+            "id": "QRlUiLn2Kk",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "low"
+              ]
+            },
+            "id": "MA_rRc1TJL",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T19:35:09.872605Z",
+        "updated_at": "2026-12-17T19:35:09.872622Z",
+        "draft_created_at": null,
+        "lead_time": 17.697,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "7ff78065-f4bb-40d2-9965-fe924be8ee87",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 14,
+        "project": 5,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 36,
+        "completed_by": 3,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "not_toxic"
+              ]
+            },
+            "id": "5aNRd0KJpL",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "rKdC7FQH66",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T19:55:02.157341Z",
+        "updated_at": "2026-12-17T19:55:02.157358Z",
+        "draft_created_at": null,
+        "lead_time": 47.884,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "eeb8ceb4-cd06-44b0-9864-bbade19584fa",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 14,
+        "project": 5,
+        "updated_by": 3,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 71,
+        "completed_by": 4,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "toxic"
+              ]
+            },
+            "id": "OAChmJu-HY",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "medium"
+              ]
+            },
+            "id": "yH7rXp-TfA",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T20:17:19.052419Z",
+        "updated_at": "2026-12-17T20:17:19.052440Z",
+        "draft_created_at": null,
+        "lead_time": 20.798,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "b0ff0789-f450-4402-a765-9b1763fd069d",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 14,
+        "project": 5,
+        "updated_by": 4,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "val_3681",
+      "text": "But you've already collected you favorable headlines for you're willingness to take in people affected by the racist immigration policy in the U.S. \n\nCanada has even co-opted the 'we are a nation of immigrants' thing.  \n\nThere should be a retraction in the media."
+    },
+    "meta": {},
+    "created_at": "2026-12-17T19:15:58.618660Z",
+    "updated_at": "2026-12-17T20:17:19.065606Z",
+    "allow_skip": true,
+    "inner_id": 9,
+    "total_annotations": 3,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 5,
+    "updated_by": 4,
+    "comment_authors": []
+  },
+  {
+    "id": 15,
+    "annotations": [
+      {
+        "id": 15,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "not_toxic"
+              ]
+            },
+            "id": "XHJrPBeZ7h",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "medium"
+              ]
+            },
+            "id": "3ZwjYbnF0-",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T19:35:47.622863Z",
+        "updated_at": "2026-12-17T19:35:47.622880Z",
+        "draft_created_at": null,
+        "lead_time": 37.58,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "f3f2aae2-0bac-48fe-aa01-c7599555576c",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 15,
+        "project": 5,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 45,
+        "completed_by": 3,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "not_toxic"
+              ]
+            },
+            "id": "SKZz3GjVx1",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "8ICxnTmvFh",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T20:01:01.511269Z",
+        "updated_at": "2026-12-17T20:01:01.511278Z",
+        "draft_created_at": null,
+        "lead_time": 44.993,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "0179e3d3-5cea-437c-a11b-6409e9f88c8a",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 15,
+        "project": 5,
+        "updated_by": 3,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 61,
+        "completed_by": 4,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "toxic"
+              ]
+            },
+            "id": "ITGBk3qOK8",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "medium"
+              ]
+            },
+            "id": "xTGCR1L2_U",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T20:14:16.295001Z",
+        "updated_at": "2026-12-17T20:14:16.295026Z",
+        "draft_created_at": null,
+        "lead_time": 25.211,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "325edcb4-ca80-4913-827e-55c6d4567e78",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 15,
+        "project": 5,
+        "updated_by": 4,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "val_3343",
+      "text": "Incorrect. The nearly $2 million federal grant of taxpayer money for transportation could have gone to safe sidewalks or safe crossings but city hall designated it for BikeShare. At the time, Amanda Fritz said it should go for longtime street safety projects but she lost on the vote. Poor kids can't safely cross the street but white hipsters must have groovy bikes. Totally wrong priorities in Portland."
+    },
+    "meta": {},
+    "created_at": "2026-12-17T19:15:58.618672Z",
+    "updated_at": "2026-12-17T20:14:16.306296Z",
+    "allow_skip": true,
+    "inner_id": 10,
+    "total_annotations": 3,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 5,
+    "updated_by": 4,
+    "comment_authors": []
+  },
+  {
+    "id": 16,
+    "annotations": [
+      {
+        "id": 16,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "not_toxic"
+              ]
+            },
+            "id": "7JQCHlwMc0",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "YHzCzuW_UA",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T19:36:01.403707Z",
+        "updated_at": "2026-12-17T19:36:01.403722Z",
+        "draft_created_at": null,
+        "lead_time": 13.62,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "0362d0c4-5968-4366-b184-aa32705a1803",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 16,
+        "project": 5,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 43,
+        "completed_by": 3,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "not_toxic"
+              ]
+            },
+            "id": "VkUXMk7Bs_",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "DbVdKQzzlh",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T19:59:43.381865Z",
+        "updated_at": "2026-12-17T19:59:43.381887Z",
+        "draft_created_at": null,
+        "lead_time": 36.328,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "9c783a9f-8824-47d3-8e33-f588ae39c4d5",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 16,
+        "project": 5,
+        "updated_by": 3,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 58,
+        "completed_by": 4,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "cannot_determine"
+              ]
+            },
+            "id": "CnySJWit8G",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "medium"
+              ]
+            },
+            "id": "y_8EJ-YZDR",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T20:13:11.805067Z",
+        "updated_at": "2026-12-17T20:13:11.805078Z",
+        "draft_created_at": null,
+        "lead_time": 62.351,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "2203b39f-a339-4a92-a628-ae9d006af743",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 16,
+        "project": 5,
+        "updated_by": 4,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "val_4547",
+      "text": "Actually, it's your comment that is a disgrace. The story reported a fact. You are free to question the motivations of the insider buying but to slam the reporting of the fact of the buying is disgraceful."
+    },
+    "meta": {},
+    "created_at": "2026-12-17T19:15:58.618685Z",
+    "updated_at": "2026-12-17T20:13:11.819599Z",
+    "allow_skip": true,
+    "inner_id": 11,
+    "total_annotations": 3,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 5,
+    "updated_by": 4,
+    "comment_authors": []
+  },
+  {
+    "id": 17,
+    "annotations": [
+      {
+        "id": 17,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "not_toxic"
+              ]
+            },
+            "id": "FlsCyfQFcU",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "BB0yRPcBKk",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T19:36:16.904151Z",
+        "updated_at": "2026-12-17T19:36:16.904167Z",
+        "draft_created_at": null,
+        "lead_time": 15.32,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "2ac409a6-af88-496e-89c7-16e1bd3e1c34",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 17,
+        "project": 5,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 42,
+        "completed_by": 3,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "not_toxic"
+              ]
+            },
+            "id": "qzoXM22aWg",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "vE7Nj8M5Fd",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T19:59:06.882356Z",
+        "updated_at": "2026-12-17T19:59:06.882381Z",
+        "draft_created_at": null,
+        "lead_time": 27.551,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "5200e7b0-dec4-4a58-a744-1ca066f52e83",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 17,
+        "project": 5,
+        "updated_by": 3,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 72,
+        "completed_by": 4,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "cannot_determine"
+              ]
+            },
+            "id": "9cRgFN-Ffh",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "medium"
+              ]
+            },
+            "id": "NQu3UZ2BpE",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T20:17:42.573562Z",
+        "updated_at": "2026-12-17T20:17:42.573575Z",
+        "draft_created_at": null,
+        "lead_time": 23.363,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "84de6474-9c0a-42ee-88a9-ef2f27418d4f",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 17,
+        "project": 5,
+        "updated_by": 4,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "val_4290",
+      "text": "I agree with the reasoning for Senator  Schatz's vote, and applaud the progressive stance he takes and hard work he does for Hawaii..seems you had to dig long and hard to find something about him that you saw as negative."
+    },
+    "meta": {},
+    "created_at": "2026-12-17T19:15:58.618697Z",
+    "updated_at": "2026-12-17T20:17:42.588152Z",
+    "allow_skip": true,
+    "inner_id": 12,
+    "total_annotations": 3,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 5,
+    "updated_by": 4,
+    "comment_authors": []
+  },
+  {
+    "id": 18,
+    "annotations": [
+      {
+        "id": 18,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "toxic"
+              ]
+            },
+            "id": "_aenqXkkcS",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "medium"
+              ]
+            },
+            "id": "d1pn3aMhME",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T19:36:26.605526Z",
+        "updated_at": "2026-12-17T19:36:26.605540Z",
+        "draft_created_at": null,
+        "lead_time": 9.537,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "8c347ccf-2fd1-4fdb-85a8-ab7259451229",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 18,
+        "project": 5,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 54,
+        "completed_by": 3,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "cannot_determine"
+              ]
+            },
+            "id": "AVyKiUx7bg",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "rVhHT-Cseu",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T20:05:29.052143Z",
+        "updated_at": "2026-12-17T20:05:29.052168Z",
+        "draft_created_at": null,
+        "lead_time": 22.016,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "2cf3bade-4c31-47e6-9c0b-d37aa6fbc642",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 18,
+        "project": 5,
+        "updated_by": 3,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 63,
+        "completed_by": 4,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "toxic"
+              ]
+            },
+            "id": "hqOnfx6Hnm",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "8fODiFFukL",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T20:14:57.363198Z",
+        "updated_at": "2026-12-17T20:14:57.363218Z",
+        "draft_created_at": null,
+        "lead_time": 11.619,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "7f32d92a-ff9e-4e15-8ee4-3785e57a5e00",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 18,
+        "project": 5,
+        "updated_by": 4,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "val_4451",
+      "text": "Your obviously an easily manipulated non resides idiot cjg"
+    },
+    "meta": {},
+    "created_at": "2026-12-17T19:15:58.618709Z",
+    "updated_at": "2026-12-17T20:14:57.378039Z",
+    "allow_skip": true,
+    "inner_id": 13,
+    "total_annotations": 3,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 5,
+    "updated_by": 4,
+    "comment_authors": []
+  },
+  {
+    "id": 19,
+    "annotations": [
+      {
+        "id": 19,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "not_toxic"
+              ]
+            },
+            "id": "Mb-Z8OyMyc",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "medium"
+              ]
+            },
+            "id": "E84h1OpexM",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T19:36:38.732266Z",
+        "updated_at": "2026-12-17T19:36:38.732276Z",
+        "draft_created_at": null,
+        "lead_time": 11.981,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "911e3a56-3683-4cd6-9fd1-ce76a6deb8f8",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 19,
+        "project": 5,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 46,
+        "completed_by": 3,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "cannot_determine"
+              ]
+            },
+            "id": "WmvuyAKXcR",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "l9Hh4X19mv",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T20:01:29.440457Z",
+        "updated_at": "2026-12-17T20:01:29.440473Z",
+        "draft_created_at": null,
+        "lead_time": 27.783,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "c3eb12c3-cb2b-4f11-bba8-1ab23678c761",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 19,
+        "project": 5,
+        "updated_by": 3,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 68,
+        "completed_by": 4,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "toxic"
+              ]
+            },
+            "id": "r7Di1dwZR6",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "AJZT_5XYbq",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T20:16:24.804059Z",
+        "updated_at": "2026-12-17T20:16:24.804070Z",
+        "draft_created_at": null,
+        "lead_time": 24.416,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "e9ded14f-e775-4531-bd6a-19a28ae937cc",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 19,
+        "project": 5,
+        "updated_by": 4,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "val_4507",
+      "text": "Aided by easy access to guns in the US, thanks to the NRA that opposes any limit on guns on the behalf of the gun manufacturers. The NRA didn't always oppose gun laws until it was taken over by right wing extremists in the 1970s in reaction to black people gaining rights to move into their neighborhood and kid's school."
+    },
+    "meta": {},
+    "created_at": "2026-12-17T19:15:58.618721Z",
+    "updated_at": "2026-12-17T20:16:24.813569Z",
+    "allow_skip": true,
+    "inner_id": 14,
+    "total_annotations": 3,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 5,
+    "updated_by": 4,
+    "comment_authors": []
+  },
+  {
+    "id": 20,
+    "annotations": [
+      {
+        "id": 20,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "cannot_determine"
+              ]
+            },
+            "id": "zzbkDYQ1W2",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "medium"
+              ]
+            },
+            "id": "0tYtnrV-er",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T19:36:52.538937Z",
+        "updated_at": "2026-12-17T19:36:52.538954Z",
+        "draft_created_at": null,
+        "lead_time": 13.651,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "84604895-3f92-4e6f-8794-585554e66838",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 20,
+        "project": 5,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 39,
+        "completed_by": 3,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "not_toxic"
+              ]
+            },
+            "id": "lywMLDlCrw",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "_YX3WJ2jdc",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T19:56:46.456650Z",
+        "updated_at": "2026-12-17T19:56:46.456668Z",
+        "draft_created_at": null,
+        "lead_time": 21.142,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "b5848091-ad2e-4407-9c15-ee68af258a84",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 20,
+        "project": 5,
+        "updated_by": 3,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 59,
+        "completed_by": 4,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "not_toxic"
+              ]
+            },
+            "id": "LSBGMjHEcs",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "3YKd3dEpYL",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T20:13:33.219604Z",
+        "updated_at": "2026-12-17T20:13:33.219615Z",
+        "draft_created_at": null,
+        "lead_time": 21.271,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "8fb61130-3a1a-4278-beb9-768f2fa411e5",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 20,
+        "project": 5,
+        "updated_by": 4,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "val_2344",
+      "text": "are you planted here by billary to put up silly comments?"
+    },
+    "meta": {},
+    "created_at": "2026-12-17T19:15:58.618732Z",
+    "updated_at": "2026-12-17T20:13:33.232233Z",
+    "allow_skip": true,
+    "inner_id": 15,
+    "total_annotations": 3,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 5,
+    "updated_by": 4,
+    "comment_authors": []
+  },
+  {
+    "id": 21,
+    "annotations": [
+      {
+        "id": 21,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "toxic"
+              ]
+            },
+            "id": "n3XlrO55V_",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "jVKZbAb8Bg",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T19:37:01.005008Z",
+        "updated_at": "2026-12-17T19:37:01.005025Z",
+        "draft_created_at": null,
+        "lead_time": 8.315,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "e68df493-d407-4dbe-bf61-84f166e8643f",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 21,
+        "project": 5,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 50,
+        "completed_by": 3,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "not_toxic"
+              ]
+            },
+            "id": "ByirSSOB0w",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "HraicERuWM",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T20:03:43.284122Z",
+        "updated_at": "2026-12-17T20:03:43.284143Z",
+        "draft_created_at": null,
+        "lead_time": 43.48,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "76f8a281-0313-4229-a329-58508fd33edf",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 21,
+        "project": 5,
+        "updated_by": 3,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 65,
+        "completed_by": 4,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "toxic"
+              ]
+            },
+            "id": "dWl6fAAyAe",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "QvBOAZic90",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T20:15:16.655806Z",
+        "updated_at": "2026-12-17T20:15:16.655828Z",
+        "draft_created_at": null,
+        "lead_time": 7.467,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "bb828a5d-8e29-406d-bb0e-a466e1929cd4",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 21,
+        "project": 5,
+        "updated_by": 4,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "val_0488",
+      "text": "Very popular President.  He's BLACK and he's YOUR PRESIDENT.\n\nYOU HAVE A BLACK PRESIDENT.\n\nok, let the crying begin..."
+    },
+    "meta": {},
+    "created_at": "2026-12-17T19:15:58.618744Z",
+    "updated_at": "2026-12-17T20:15:16.668778Z",
+    "allow_skip": true,
+    "inner_id": 16,
+    "total_annotations": 3,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 5,
+    "updated_by": 4,
+    "comment_authors": []
+  },
+  {
+    "id": 22,
+    "annotations": [
+      {
+        "id": 22,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "cannot_determine"
+              ]
+            },
+            "id": "300_qiFX68",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "mnl3wdbM2L",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T19:37:16.272388Z",
+        "updated_at": "2026-12-17T19:37:16.272405Z",
+        "draft_created_at": null,
+        "lead_time": 15.112,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "8f2c5fdf-a5a8-4033-960d-ca6ac270a9be",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 22,
+        "project": 5,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 52,
+        "completed_by": 3,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "not_toxic"
+              ]
+            },
+            "id": "mG5RqVJ1z0",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "5C9ML1IEEC",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T20:04:45.468312Z",
+        "updated_at": "2026-12-17T20:04:45.468326Z",
+        "draft_created_at": null,
+        "lead_time": 24.348,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "d67470c6-0a96-4cd6-a53b-54e0e6254cb5",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 22,
+        "project": 5,
+        "updated_by": 3,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 57,
+        "completed_by": 4,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "not_toxic"
+              ]
+            },
+            "id": "512lakxJib",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "AhyvbZfJsb",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T20:12:09.264660Z",
+        "updated_at": "2026-12-17T20:12:09.264678Z",
+        "draft_created_at": null,
+        "lead_time": 67.684,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "537ca5ee-09d0-4293-832e-1831511367a4",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 22,
+        "project": 5,
+        "updated_by": 4,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "val_3054",
+      "text": "You aren't making the deal. So step back from the keyboard."
+    },
+    "meta": {},
+    "created_at": "2026-12-17T19:15:58.618755Z",
+    "updated_at": "2026-12-17T20:12:09.277870Z",
+    "allow_skip": true,
+    "inner_id": 17,
+    "total_annotations": 3,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 5,
+    "updated_by": 4,
+    "comment_authors": []
+  },
+  {
+    "id": 23,
+    "annotations": [
+      {
+        "id": 23,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "not_toxic"
+              ]
+            },
+            "id": "yh35rykN6k",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "medium"
+              ]
+            },
+            "id": "JjJiJXrbjy",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T19:37:43.022174Z",
+        "updated_at": "2026-12-17T19:37:43.022202Z",
+        "draft_created_at": null,
+        "lead_time": 26.579,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "b4b45746-15fb-41a0-9155-a70966eecf85",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 23,
+        "project": 5,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 37,
+        "completed_by": 3,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "cannot_determine"
+              ]
+            },
+            "id": "ivcmiDXLjg",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "HejOAOp4L4",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T19:55:30.591805Z",
+        "updated_at": "2026-12-17T19:55:30.591827Z",
+        "draft_created_at": null,
+        "lead_time": 28.26,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "25f03d2a-9c54-489f-a085-93778a2e8945",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 23,
+        "project": 5,
+        "updated_by": 3,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 67,
+        "completed_by": 4,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "toxic"
+              ]
+            },
+            "id": "tYX0EbITvT",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "95XTC0AkN2",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T20:16:00.259055Z",
+        "updated_at": "2026-12-17T20:16:00.259068Z",
+        "draft_created_at": null,
+        "lead_time": 16.521,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "51140928-8e94-457d-a666-ea35f73eaaba",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 23,
+        "project": 5,
+        "updated_by": 4,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "val_3299",
+      "text": "The level of the stupidity with the schools is appalling! How about we just ask the kids not to talk, breath or do anything that may possibly offend someone. I am offended by the school system.  I want them to stop their stupidity!"
+    },
+    "meta": {},
+    "created_at": "2026-12-17T19:15:58.618767Z",
+    "updated_at": "2026-12-17T20:16:00.276255Z",
+    "allow_skip": true,
+    "inner_id": 18,
+    "total_annotations": 3,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 5,
+    "updated_by": 4,
+    "comment_authors": []
+  },
+  {
+    "id": 24,
+    "annotations": [
+      {
+        "id": 24,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "cannot_determine"
+              ]
+            },
+            "id": "BPk7kqfBbK",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "mVsIZMs1tA",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T19:37:51.137493Z",
+        "updated_at": "2026-12-17T19:37:51.137510Z",
+        "draft_created_at": null,
+        "lead_time": 7.952,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "df3dc6df-2f2c-430c-9d7d-6eece858928e",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 24,
+        "project": 5,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 53,
+        "completed_by": 3,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "toxic"
+              ]
+            },
+            "id": "SmAYz6M5xy",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "M1kN4gLs0w",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T20:05:06.850393Z",
+        "updated_at": "2026-12-17T20:05:06.850414Z",
+        "draft_created_at": null,
+        "lead_time": 21.234,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "c4d8fbf1-1547-4c00-ae9b-523dd9acc3d0",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 24,
+        "project": 5,
+        "updated_by": 3,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 79,
+        "completed_by": 4,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "not_toxic"
+              ]
+            },
+            "id": "HnEw2cVXIo",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "medium"
+              ]
+            },
+            "id": "XEHquaQCdv",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T20:20:14.847989Z",
+        "updated_at": "2026-12-17T20:20:14.848007Z",
+        "draft_created_at": null,
+        "lead_time": 14.529,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "f88d5c60-9ef7-4328-add4-42e7b9a23506",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 24,
+        "project": 5,
+        "updated_by": 4,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "val_2147",
+      "text": "Could this guy possibly be more of a horse's rear end?"
+    },
+    "meta": {},
+    "created_at": "2026-12-17T19:15:58.618779Z",
+    "updated_at": "2026-12-17T20:20:14.861159Z",
+    "allow_skip": true,
+    "inner_id": 19,
+    "total_annotations": 3,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 5,
+    "updated_by": 4,
+    "comment_authors": []
+  },
+  {
+    "id": 25,
+    "annotations": [
+      {
+        "id": 41,
+        "completed_by": 3,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "cannot_determine"
+              ]
+            },
+            "id": "1AUD5g9vp-",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "R4uvCqOi6w",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T19:58:39.155912Z",
+        "updated_at": "2026-12-17T19:58:39.155931Z",
+        "draft_created_at": null,
+        "lead_time": 63.684,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "d246bd14-ebe0-47b7-9c3a-7c531886d7d4",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 25,
+        "project": 5,
+        "updated_by": 3,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 77,
+        "completed_by": 4,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "toxic"
+              ]
+            },
+            "id": "ROJ0dkwPlu",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "prWLDjs3jr",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T20:19:38.819884Z",
+        "updated_at": "2026-12-17T20:19:38.819907Z",
+        "draft_created_at": null,
+        "lead_time": 12.798,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "645c4e4c-360a-4034-b0fe-34641c66dbd8",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 25,
+        "project": 5,
+        "updated_by": 4,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 81,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "cannot_determine"
+              ]
+            },
+            "id": "xnl-BZzD6i",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "low"
+              ]
+            },
+            "id": "KwYQNzJW-w",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T20:21:24.211261Z",
+        "updated_at": "2026-12-17T20:21:24.211283Z",
+        "draft_created_at": "2026-12-17T20:21:15.592205Z",
+        "lead_time": 34.608,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "3ade9a57-b121-4ff0-87c7-8eb6a65bf32d",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 25,
+        "project": 5,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "val_0762",
+      "text": "Meanwhile, the living corpse continues to chime-in on Catholic issues.  The guy was a traditionalist; not the kind of guy who takes 600 years of life-term Pope elections lightly.  He talked about a homosexual mafia, and Francis spoke of the homosexual mafia.  And now Jim Martin is promoting same-sex marriage and same-sex acts while accepting a Vatican communications post.  You have eyes, but you don't see."
+    },
+    "meta": {},
+    "created_at": "2026-12-17T19:15:58.618791Z",
+    "updated_at": "2026-12-17T20:21:24.225415Z",
+    "allow_skip": true,
+    "inner_id": 20,
+    "total_annotations": 3,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 5,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 26,
+    "annotations": [
+      {
+        "id": 26,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "toxic"
+              ]
+            },
+            "id": "96i5ITU6yp",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "ZqSw64n3dI",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T19:38:18.037000Z",
+        "updated_at": "2026-12-17T19:38:18.037013Z",
+        "draft_created_at": null,
+        "lead_time": 9.018,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "7a7f15a4-5ff8-4dee-8532-4588c0175cd9",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 26,
+        "project": 5,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 32,
+        "completed_by": 3,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "cannot_determine"
+              ]
+            },
+            "id": "SrvzYgcATa",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "ZWEDTMOF-M",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T19:51:18.297540Z",
+        "updated_at": "2026-12-17T19:51:18.297559Z",
+        "draft_created_at": "2026-12-17T19:50:55.120358Z",
+        "lead_time": 66.218,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "ca8031ac-a795-44c1-8ee5-a3709fe4113d",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 26,
+        "project": 5,
+        "updated_by": 3,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 76,
+        "completed_by": 4,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "cannot_determine"
+              ]
+            },
+            "id": "dIFEDioAq5",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "ApagoZoWkd",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T20:19:25.846617Z",
+        "updated_at": "2026-12-17T20:19:25.846635Z",
+        "draft_created_at": null,
+        "lead_time": 25.244,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "4ab1be9f-0a69-4e7e-9d94-c8f88ee08f20",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 26,
+        "project": 5,
+        "updated_by": 4,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "val_1528",
+      "text": "WHEN CLOWN MASKS ARE OUTLAWED, ONLY OUTLAWS WILL HAVE CLOWN MASKS!!!  =:-o"
+    },
+    "meta": {},
+    "created_at": "2026-12-17T19:15:58.618803Z",
+    "updated_at": "2026-12-17T20:19:25.860470Z",
+    "allow_skip": true,
+    "inner_id": 21,
+    "total_annotations": 3,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 5,
+    "updated_by": 4,
+    "comment_authors": []
+  },
+  {
+    "id": 27,
+    "annotations": [
+      {
+        "id": 27,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "cannot_determine"
+              ]
+            },
+            "id": "pwMn0Gxsj5",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "asMVJEpWVB",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T19:38:56.622479Z",
+        "updated_at": "2026-12-17T19:38:56.622498Z",
+        "draft_created_at": null,
+        "lead_time": 38.436,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "653a058c-cc2a-46c0-85d3-9fb03fbc1db1",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 27,
+        "project": 5,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 38,
+        "completed_by": 3,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "not_toxic"
+              ]
+            },
+            "id": "IQUI44K0Cz",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "bgSxq6uwVI",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T19:56:25.148099Z",
+        "updated_at": "2026-12-17T19:56:25.148122Z",
+        "draft_created_at": null,
+        "lead_time": 54.379,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "4b5941d2-b629-4416-8fb2-446bbfec67ef",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 27,
+        "project": 5,
+        "updated_by": 3,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 66,
+        "completed_by": 4,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "toxic"
+              ]
+            },
+            "id": "yNplVdpN5G",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "medium"
+              ]
+            },
+            "id": "oip04mkXsD",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T20:15:43.547118Z",
+        "updated_at": "2026-12-17T20:15:43.547135Z",
+        "draft_created_at": null,
+        "lead_time": 26.75,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "0315cf65-8a7b-4ef4-aabc-b18bf1c1d67b",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 27,
+        "project": 5,
+        "updated_by": 4,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "val_0287",
+      "text": "You don't cherry-pick sources and nobody said you did. You cherry pick what you quote and cite FROM your sources. You start with known liars, and when you know you'll get called out on it, you go and grab some bits from respectable sources that you can pretend makes it sound like they support your argument. Heck - it's in the post you just replied to, showing how Klotzbach does NOT in fact support your conclusions in the least and in fact supports the OPPOSITE conclusion !"
+    },
+    "meta": {},
+    "created_at": "2026-12-17T19:15:58.618815Z",
+    "updated_at": "2026-12-17T20:15:43.560146Z",
+    "allow_skip": true,
+    "inner_id": 22,
+    "total_annotations": 3,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 5,
+    "updated_by": 4,
+    "comment_authors": []
+  },
+  {
+    "id": 28,
+    "annotations": [
+      {
+        "id": 28,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "cannot_determine"
+              ]
+            },
+            "id": "vZgM6sXfDX",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "v7qQ4_4m5k",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T19:39:18.821579Z",
+        "updated_at": "2026-12-17T19:39:18.821593Z",
+        "draft_created_at": null,
+        "lead_time": 22.048,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "695b19c5-bc40-4def-8eba-251ffcbe5879",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 28,
+        "project": 5,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 51,
+        "completed_by": 3,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "cannot_determine"
+              ]
+            },
+            "id": "K8UD--QjWu",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "OiJIukweg-",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T20:04:20.972368Z",
+        "updated_at": "2026-12-17T20:04:20.972382Z",
+        "draft_created_at": null,
+        "lead_time": 37.516,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "981fcd02-f09f-4e9d-9001-0107922baa8d",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 28,
+        "project": 5,
+        "updated_by": 3,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 62,
+        "completed_by": 4,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "cannot_determine"
+              ]
+            },
+            "id": "wIOPpDzaJe",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "medium"
+              ]
+            },
+            "id": "eO7dDDxuNt",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T20:14:45.606346Z",
+        "updated_at": "2026-12-17T20:14:45.606364Z",
+        "draft_created_at": null,
+        "lead_time": 29.153,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "1082c713-f754-4367-85c4-82b34866cd6d",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 28,
+        "project": 5,
+        "updated_by": 4,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "val_3433",
+      "text": "Acting chief said if it were his child, he \"might\" be upset??  What da hell kind of comment is that?  The mother did a great job of keeping calm.  If that were my child and I got that response, I'd be going wild and would be throwing things.  Michael Green, Eric Seitz, Myles Breiner - one of you please help this family.  This is unacceptable!"
+    },
+    "meta": {},
+    "created_at": "2026-12-17T19:15:58.618827Z",
+    "updated_at": "2026-12-17T20:14:45.619585Z",
+    "allow_skip": true,
+    "inner_id": 23,
+    "total_annotations": 3,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 5,
+    "updated_by": 4,
+    "comment_authors": []
+  },
+  {
+    "id": 29,
+    "annotations": [
+      {
+        "id": 29,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "toxic"
+              ]
+            },
+            "id": "Kb616O3HiD",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "medium"
+              ]
+            },
+            "id": "dgYX0rthUn",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T19:39:35.238789Z",
+        "updated_at": "2026-12-17T19:39:35.238817Z",
+        "draft_created_at": null,
+        "lead_time": 16.262,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "abfac296-304d-4cf4-abc5-0af79e4a6ab5",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 29,
+        "project": 5,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 44,
+        "completed_by": 3,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "not_toxic"
+              ]
+            },
+            "id": "9ZYyARj_Mn",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "ePV_ueG3v-",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T20:00:16.364938Z",
+        "updated_at": "2026-12-17T20:00:16.364957Z",
+        "draft_created_at": null,
+        "lead_time": 32.81,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "862b89c6-8034-4425-beab-00434deaf56b",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 29,
+        "project": 5,
+        "updated_by": 3,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 73,
+        "completed_by": 4,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "toxic"
+              ]
+            },
+            "id": "ow-OYV6HR_",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "xVpXDR8PhJ",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T20:17:59.847648Z",
+        "updated_at": "2026-12-17T20:17:59.847665Z",
+        "draft_created_at": null,
+        "lead_time": 17.089,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "34aeb74a-72c2-4957-9e8f-3f7150a90cd6",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 29,
+        "project": 5,
+        "updated_by": 4,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "val_4041",
+      "text": "Perhaps there is a time limit because I cannot comment on my other account which was blocked less than 30 days ago.  Perhaps there is a time limit so anyone restricted less than 30 days or 60 days are censored.  I'll find out shortly since my last restriction, which I had reversed by emailing CC, was almost 30 days ago."
+    },
+    "meta": {},
+    "created_at": "2026-12-17T19:15:58.618840Z",
+    "updated_at": "2026-12-17T20:17:59.861048Z",
+    "allow_skip": true,
+    "inner_id": 24,
+    "total_annotations": 3,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 5,
+    "updated_by": 4,
+    "comment_authors": []
+  },
+  {
+    "id": 30,
+    "annotations": [
+      {
+        "id": 30,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "toxic"
+              ]
+            },
+            "id": "J9IxeC5rOw",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "wRwGeYqR7M",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T19:39:41.856608Z",
+        "updated_at": "2026-12-17T19:39:41.856626Z",
+        "draft_created_at": null,
+        "lead_time": 6.462,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "361bf41b-970b-441b-bb32-2d640317679f",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 30,
+        "project": 5,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 33,
+        "completed_by": 3,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "cannot_determine"
+              ]
+            },
+            "id": "6rwihu0ufE",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "aKw9wbP8HQ",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T19:52:06.548611Z",
+        "updated_at": "2026-12-17T19:52:06.548635Z",
+        "draft_created_at": null,
+        "lead_time": 48.088,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "1a7bac6f-38f0-4507-bead-ca2821cdec01",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 30,
+        "project": 5,
+        "updated_by": 3,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      },
+      {
+        "id": 70,
+        "completed_by": 4,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "toxic"
+              ]
+            },
+            "id": "2PRRmFCWHt",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "high"
+              ]
+            },
+            "id": "Lrl5ZtIX76",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T20:16:58.100538Z",
+        "updated_at": "2026-12-17T20:16:58.100547Z",
+        "draft_created_at": null,
+        "lead_time": 10.925,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "e1eacf7f-e1f8-44d8-acd2-895b8afe5cb4",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 30,
+        "project": 5,
+        "updated_by": 4,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "val_3422",
+      "text": "Celts are a bunch of stupid dirty invaders. GO Druids GO."
+    },
+    "meta": {},
+    "created_at": "2026-12-17T19:15:58.618851Z",
+    "updated_at": "2026-12-17T20:16:58.108283Z",
+    "allow_skip": true,
+    "inner_id": 25,
+    "total_annotations": 3,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 5,
+    "updated_by": 4,
+    "comment_authors": []
+  }
+]

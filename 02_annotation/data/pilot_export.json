@@ -1,0 +1,372 @@
+[
+  {
+    "id": 1,
+    "annotations": [
+      {
+        "id": 1,
+        "completed_by": 2,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "not_toxic"
+              ]
+            },
+            "id": "ya_KjO2BhE",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "medium"
+              ]
+            },
+            "id": "nq5b_rRMwk",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T19:24:33.597631Z",
+        "updated_at": "2026-12-17T19:24:33.597653Z",
+        "draft_created_at": null,
+        "lead_time": 157.984,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "becdd0c4-6a52-43e3-9742-17e9e91a5aff",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 1,
+        "project": 1,
+        "updated_by": 2,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "file_upload": "26f50546-tasks_pilot.json",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "val_0680",
+      "text": "I don't see a solid logical connection in your comparison. The act of rape/murder violates another's civil rights as part of the act. Owning a gun doesn't violate anyone's civil rights until it is used against them. A better comparison would be to compare gun ownership to drug possession.\nWith that perspective, his argument isn't as stupid as you suggest."
+    },
+    "meta": {},
+    "created_at": "2026-12-17T18:41:49.204912Z",
+    "updated_at": "2026-12-17T19:24:33.613086Z",
+    "allow_skip": true,
+    "inner_id": 1,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 2,
+    "comment_authors": []
+  },
+  {
+    "id": 2,
+    "annotations": [
+      {
+        "id": 2,
+        "completed_by": 2,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "cannot_determine"
+              ]
+            },
+            "id": "BDXfkj-409",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "medium"
+              ]
+            },
+            "id": "Pro7ZTtJ8V",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T19:24:52.622708Z",
+        "updated_at": "2026-12-17T19:24:52.622717Z",
+        "draft_created_at": null,
+        "lead_time": 18.867,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "9784b911-dc29-4b11-ad97-92caca58fbbe",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 2,
+        "project": 1,
+        "updated_by": 2,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "file_upload": "26f50546-tasks_pilot.json",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "val_1306",
+      "text": "Miserable bunch in St. Appolinaire. \n\nSt. Appolinaire. What is that? The Francophone version of Mississippi?"
+    },
+    "meta": {},
+    "created_at": "2026-12-17T18:41:49.204948Z",
+    "updated_at": "2026-12-17T19:24:52.634898Z",
+    "allow_skip": true,
+    "inner_id": 2,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 2,
+    "comment_authors": []
+  },
+  {
+    "id": 3,
+    "annotations": [
+      {
+        "id": 3,
+        "completed_by": 2,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "not_toxic"
+              ]
+            },
+            "id": "xCTIONk5UE",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "medium"
+              ]
+            },
+            "id": "sw279NzOL-",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T19:25:30.371902Z",
+        "updated_at": "2026-12-17T19:25:30.371916Z",
+        "draft_created_at": null,
+        "lead_time": 37.599,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "3f2fc84d-5a8e-417a-b09d-888d9bf4d1db",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 3,
+        "project": 1,
+        "updated_by": 2,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "file_upload": "26f50546-tasks_pilot.json",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "val_1279",
+      "text": "Good question.  I wonder if they will report the truth if they do determine why he did it."
+    },
+    "meta": {},
+    "created_at": "2026-12-17T18:41:49.204971Z",
+    "updated_at": "2026-12-17T19:25:30.384501Z",
+    "allow_skip": true,
+    "inner_id": 3,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 2,
+    "comment_authors": []
+  },
+  {
+    "id": 4,
+    "annotations": [
+      {
+        "id": 4,
+        "completed_by": 2,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "toxic"
+              ]
+            },
+            "id": "77G9Eq5Lx8",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "medium"
+              ]
+            },
+            "id": "BSO4jRLqxa",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T19:25:47.793812Z",
+        "updated_at": "2026-12-17T19:25:47.793826Z",
+        "draft_created_at": null,
+        "lead_time": 17.272,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "eec7caeb-d192-4095-9e94-28faa2e0094c",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 4,
+        "project": 1,
+        "updated_by": 2,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "file_upload": "26f50546-tasks_pilot.json",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "val_3503",
+      "text": "Basic rule of this Liberal government: if there is a problem, compensate it, and it will probably go away.  Seems the Liberals also believe the Canadian taxpayer is a font of never ending financial resources!"
+    },
+    "meta": {},
+    "created_at": "2026-12-17T18:41:49.204991Z",
+    "updated_at": "2026-12-17T19:25:47.805410Z",
+    "allow_skip": true,
+    "inner_id": 4,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 2,
+    "comment_authors": []
+  },
+  {
+    "id": 5,
+    "annotations": [
+      {
+        "id": 5,
+        "completed_by": 2,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "cannot_determine"
+              ]
+            },
+            "id": "eI6drIh2Ej",
+            "from_name": "toxicity",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "low"
+              ]
+            },
+            "id": "RwUTwXw4KV",
+            "from_name": "confidence",
+            "to_name": "text",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-17T19:26:17.955913Z",
+        "updated_at": "2026-12-17T19:26:17.955927Z",
+        "draft_created_at": null,
+        "lead_time": 30.015,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "6bb2fa04-9e73-453c-acf1-ffa6cd85479f",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 5,
+        "project": 1,
+        "updated_by": 2,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "file_upload": "26f50546-tasks_pilot.json",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "val_1294",
+      "text": "True but some clarification here: this has nothing to do with race or a white person shooting a black man...it was a black cop. So go protest blacks i guess. Or in tulsa, go protest white woman since it was a white woman. The caricature of the yosemite sam white cop attack blacks is just as stupid as the caricature of blacks as  crackheads and thugs..."
+    },
+    "meta": {},
+    "created_at": "2026-12-17T18:41:49.205021Z",
+    "updated_at": "2026-12-17T19:26:17.968416Z",
+    "allow_skip": true,
+    "inner_id": 5,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 2,
+    "comment_authors": []
+  }
+]
